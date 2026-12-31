@@ -95,7 +95,7 @@ class DetealisScreen extends StatelessWidget
                                       children: [
                                         Text(
                                           'Dr. ${_model.name} ',
-                                          style: Theme.of(context).textTheme.subtitle2,
+                                          style: Theme.of(context).textTheme.titleSmall,
                                         ),
                                         SizedBox(height: deviceHeight*0.012,),
                                         Text(

@@ -34,7 +34,7 @@ Widget BuildCategoriesItem(context,CategoriesModel model)
         SizedBox(height:isLandScape?deviceHeight*0.009: deviceHeight*0.007,),
         Text(
           '${model.specialist}',
-          style: Theme.of(context).textTheme.headline3,
+          style: Theme.of(context).textTheme.displaySmall,
         ),
         SizedBox(height: deviceHeight*0.004,),
         Container(
@@ -50,7 +50,7 @@ Widget BuildCategoriesItem(context,CategoriesModel model)
           ),
           child: Text(
             '${model.numsOfDoc} Doctors',
-            style: Theme.of(context).textTheme.headline4,
+            style: Theme.of(context).textTheme.headlineMedium,
             textAlign: TextAlign.center,
           ),
         ),
@@ -75,28 +75,29 @@ Widget BuildDoctorsItem(context,DoctorModel model)
         color: whiteColor,
         borderRadius: BorderRadius.circular(5),
       ),
-      height:isLandScape?deviceHeight*0.25: deviceHeight*0.1,
+      height:isLandScape?deviceHeight*0.25: deviceHeight*0.125,
       width:isLandScape?deviceWidth*0.7: deviceWidth,
       child: Row(
         children: [
           Image(image: AssetImage('${model.image}'),height:isLandScape?deviceHeight*0.16: deviceHeight*0.08,
             width:deviceWidth*0.2,),
           SizedBox(width: deviceWidth*0.03,),
-          Column(
+          Expanded(child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(
                 'Dr. ${model.name} ',
-                style: Theme.of(context).textTheme.headline5,
+                style: Theme.of(context).textTheme.headlineSmall,
               ),
               SizedBox(height: deviceHeight*0.012,),
               Row(
                 children: [
-                  Container(
-                    width: deviceWidth*0.27,
+                  Expanded(
                     child: Text(
                       '${model.specialist}',
-                      style:Theme.of(context).textTheme.headline6 ,),
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style:Theme.of(context).textTheme.titleLarge ,),
                   ),
                   SizedBox(width: deviceWidth*0.05,),
                   Icon(Icons.star,color: Colors.yellow,),
@@ -104,21 +105,22 @@ Widget BuildDoctorsItem(context,DoctorModel model)
                     width: deviceWidth*0.06,
                     child: Text(
                       '${model.rate}',
-                      style: Theme.of(context).textTheme.subtitle1,
+                      style: Theme.of(context).textTheme.titleMedium,
                     ),
                   ),
                   Icon(Icons.location_on,color: Colors.yellow,),
                   Container(
-                    width: deviceWidth*0.1,
+                    width: deviceWidth*0.15,
                     child: Text(
                       '${model.distance}Km',
-                      style: Theme.of(context).textTheme.subtitle1,
+                      maxLines: 1,
+                      style: Theme.of(context).textTheme.titleMedium,
                     ),
                   ),
                 ],
               ),
             ],
-          )
+          ))
         ],
       ),
     ),

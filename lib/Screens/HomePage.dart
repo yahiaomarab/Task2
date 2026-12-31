@@ -50,7 +50,7 @@ class HomePage extends StatelessWidget
                           mainAxisSize: MainAxisSize.min,
                           children: [
                             Icon(Icons.filter_list_rounded),
-                            SizedBox(width:deviceWidth*0.7),
+                            Spacer(),
                             BuildNotifacitionIcon(context),
                             SizedBox(width:deviceWidth*0.03),
                             Container(
@@ -87,9 +87,9 @@ class HomePage extends StatelessWidget
                          child: Column(
                            crossAxisAlignment: CrossAxisAlignment.start,
                            children: [
-                             Text('Hi, Yahia',style: Theme.of(context).textTheme.headline1,),
+                             Text('Hi, Yahia',style: Theme.of(context).textTheme.displayLarge,),
                              SizedBox(height: deviceHeight*0.008,),
-                             Text('Welcome Back',style: Theme.of(context).textTheme.bodyText1,),
+                             Text('Welcome Back',style: Theme.of(context).textTheme.bodyLarge,),
                              SizedBox(height: deviceHeight*0.04,),
                              Stack(
                                alignment: AlignmentDirectional.topEnd,
@@ -102,7 +102,7 @@ class HomePage extends StatelessWidget
                                    child: TextFormField(
                                      decoration: InputDecoration(
                                        label: Text('search...'),
-                                       labelStyle: Theme.of(context).textTheme.caption,
+                                       labelStyle: Theme.of(context).textTheme.bodySmall,
                                        border:OutlineInputBorder(
                                          borderSide: BorderSide.none,
                                        ) ,
@@ -123,11 +123,11 @@ class HomePage extends StatelessWidget
                              SizedBox(height: deviceHeight*0.04,),
                              Row(
                                children: [
-                                 Text('Category',style: Theme.of(context).textTheme.bodyText2),
+                                 Text('Category',style: Theme.of(context).textTheme.bodyMedium),
                                  Spacer(),
                                  Padding(
                                    padding:  EdgeInsets.only(right: deviceWidth*0.07),
-                                   child: Text('See All',style: Theme.of(context).textTheme.headline2),
+                                   child: Text('See All',style: Theme.of(context).textTheme.displayMedium),
                                  ),
                                ],
                              ),
@@ -145,11 +145,11 @@ class HomePage extends StatelessWidget
                              SizedBox(height:isLandScape?deviceHeight*0.02: deviceHeight*0.04,),
                              Row(
                                children: [
-                                 Text('Top Rate',style: Theme.of(context).textTheme.bodyText2),
+                                 Text('Top Rate',style: Theme.of(context).textTheme.bodyMedium),
                                  Spacer(),
                                  Padding(
                                    padding:  EdgeInsets.only(right: deviceWidth*0.07),
-                                   child: Text('See All',style: Theme.of(context).textTheme.headline2),
+                                   child: Text('See All',style: Theme.of(context).textTheme.displayMedium),
                                  ),
                                ],
                              ),
