@@ -30,8 +30,7 @@ flutter test
 
 ## Status
 
-Training task (2023).
-
+Learning / archived training task (2023). Not run in this pass: `pubspec.yaml` pins Dart `>=2.18.6 <3.0.0` with 2023-era dependencies (e.g. flutter_bloc 7), so it needs a dependency/SDK modernisation before it can build on current Flutter. No screenshot is shown because the app was not run.
 ---
 
-**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer · [LinkedIn](https://www.linkedin.com/in/yahia-omar-169830284/)
+**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer
